@@ -1,0 +1,56 @@
+# -*- coding: mbcs -*-
+from part import *
+from material import *
+from section import *
+from assembly import *
+from step import *
+from interaction import *
+from load import *
+from mesh import *
+from optimization import *
+from job import *
+from sketch import *
+from visualization import *
+from connectorBehavior import *
+mdb.Job(atTime=None, contactPrint=OFF, description='', echoPrint=OFF, 
+    explicitPrecision=SINGLE, getMemoryFromAnalysis=True, historyPrint=OFF, 
+    memory=90, memoryUnits=PERCENTAGE, model='2_D_truss', modelPrint=OFF, name=
+    '2-D_truss', nodalOutputPrecision=SINGLE, queue=None, resultsFormat=ODB, 
+    scratch='', type=ANALYSIS, userSubroutine='', waitHours=0, waitMinutes=0)
+mdb.jobs['2-D_truss'].submit(consistencyChecking=OFF)
+mdb.jobs['2-D_truss']._Message(STARTED, {'phase': BATCHPRE_PHASE, 
+    'jobName': '2-D_truss', 'clientHost': 'snnehhakpattar', 'handle': 0})
+mdb.jobs['2-D_truss']._Message(WARNING, {
+    'message': 'FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED FOR TWO-DIMENSIONAL SOLID ELEMENTS AND THESE ELEMENTS ARE INVOLVED IN AN INTERACTION SUCH AS CONTACT, THE SAME THICKNESS SHOULD BE SPECIFIED FOR THE OUT-OF-PLANE THICKNESS OF THE CORRESPONDING SURFACE UNDER *SURFACE INTERACTION.', 
+    'phase': BATCHPRE_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(ODB_FILE, {
+    'file': 'C:\\Users\\sneha\\OneDrive\\Desktop\\Workshop 4\\2-D_truss.odb', 
+    'phase': BATCHPRE_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(COMPLETED, {
+    'message': 'Analysis phase complete', 'phase': BATCHPRE_PHASE, 
+    'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(STARTED, {'phase': STANDARD_PHASE, 
+    'jobName': '2-D_truss', 'clientHost': 'snnehhakpattar', 'handle': 39048})
+mdb.jobs['2-D_truss']._Message(STEP, {'stepId': 1, 'phase': STANDARD_PHASE, 
+    'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(ODB_FRAME, {'step': 0, 'frame': 0, 
+    'phase': STANDARD_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(MEMORY_ESTIMATE, {'memory': 24.0, 
+    'phase': STANDARD_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(PHYSICAL_MEMORY, {'physical_memory': 7877.0, 
+    'phase': STANDARD_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(MINIMUM_MEMORY, {'minimum_memory': 17.0, 
+    'phase': STANDARD_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(ODB_FRAME, {'step': 0, 'frame': 1, 
+    'phase': STANDARD_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(STATUS, {'step': 1, 'increment': 1, 
+    'attempts': 1, 'severe': 0, 'equilibrium': 1, 'iterations': 1, 
+    'totalTime': 1.0, 'stepTime': 1.0, 'timeIncrement': 1.0, 
+    'phase': STANDARD_PHASE, 'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(END_STEP, {'stepId': 1, 'phase': STANDARD_PHASE, 
+    'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(COMPLETED, {
+    'message': 'Analysis phase complete', 'phase': STANDARD_PHASE, 
+    'jobName': '2-D_truss'})
+mdb.jobs['2-D_truss']._Message(JOB_COMPLETED, {
+    'time': 'Thu Nov  6 22:36:32 2025', 'jobName': '2-D_truss'})
